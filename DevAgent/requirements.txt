@@ -1,0 +1,14 @@
+# DevAgent 依赖清单
+# 项目设计为轻量级，仅依赖 Python 标准库
+# 以下为可选的增强依赖
+
+# 代码格式化（可选）
+# black>=23.0.0
+# autopep8>=2.0.0
+
+# 代码分析（可选）
+# pylint>=3.0.0
+# flake8>=6.0.0
+
+# 注意：核心功能不依赖任何第三方库
+# 仅使用 Python 标准库：os, sys, subprocess, re, glob, abc 等
