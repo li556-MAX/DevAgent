@@ -1,0 +1,17 @@
+# DevAgent 依赖清单
+# 核心功能仅依赖 Python 标准库，以下为可选增强依赖
+
+# 代码格式化（可选）
+black>=23.0.0
+autopep8>=2.0.0
+
+# 代码检查（可选）
+pylint>=3.0.0
+flake8>=6.0.0
+
+# 测试框架
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# .env 文件支持（可选，项目内置了简易实现）
+# python-dotenv>=1.0.0
